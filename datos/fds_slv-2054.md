@@ -1,0 +1,12 @@
+# Solvente G15
+Identificador: SLV-2054
+
+> EJEMPLO FICTICIO para probar el código. No usar como guía de seguridad.
+
+## Sección 1: Identificación
+Nombre del producto: Solvente G15. Uso: solvente de laboratorio.
+
+## Sección 8: Controles de exposición y protección personal
+Usar gafas de seguridad.
+
+Usar guantes de caucho butílico. Asegurar buena ventilación.

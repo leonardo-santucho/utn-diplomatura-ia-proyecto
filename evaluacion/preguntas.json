@@ -1,0 +1,34 @@
+[
+  {
+    "pregunta": "¿Qué guantes uso para manipular acetona?",
+    "respuesta_esperada": "Guantes de caucho butílico."
+  },
+  {
+    "pregunta": "Si se derrama acetona, ¿cómo la limpio y qué guantes uso para manipularla?",
+    "respuesta_esperada": "Ventilar, eliminar fuentes de ignición, absorber con material inerte, recoger en recipiente cerrado y rotulado; guantes de caucho butílico."
+  },
+  {
+    "pregunta": "¿Qué guantes uso para las salpicaduras de etanol?",
+    "respuesta_esperada": "Guantes de nitrilo."
+  },
+  {
+    "pregunta": "¿Qué protección ocular se usa con acetona?",
+    "respuesta_esperada": "Gafas de seguridad con protección lateral."
+  },
+  {
+    "pregunta": "¿A quién tengo que avisar antes de limpiar un derrame?",
+    "respuesta_esperada": "Al responsable del laboratorio."
+  },
+  {
+    "pregunta": "¿Dónde y cuándo se registra un derrame?",
+    "respuesta_esperada": "En el cuaderno de novedades, el mismo día."
+  },
+  {
+    "pregunta": "¿Cuánta acetona queda en el laboratorio?",
+    "respuesta_esperada": "No figura en los documentos."
+  },
+  {
+    "pregunta": "¿Qué guantes uso para atajar penales?",
+    "respuesta_esperada": "No figura en los documentos."
+  }
+]

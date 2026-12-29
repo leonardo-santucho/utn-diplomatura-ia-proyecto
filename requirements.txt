@@ -1,0 +1,9 @@
+langchain-chroma==1.2.0
+langchain-openai==1.8.11
+langchain-text-splitters==1.2.0
+python-dotenv
+ipykernel
+bcrypt<5.1
+rank_bm25
+fastembed==0.10.0
+ragas==0.4.4
